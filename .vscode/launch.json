@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Командный ИИ · запустить бота",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/bot.py",
+            "cwd": "${workspaceFolder}",
+            "windows": { "python": "${workspaceFolder}/.venv/Scripts/python.exe" },
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

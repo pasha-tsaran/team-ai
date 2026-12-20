@@ -1,0 +1,10 @@
+haystack-ai==3.6.0
+pinecone-haystack==7.0.0
+pinecone==11.1.0
+openai==3.74.1
+pyTelegramBotAPI==4.38.0
+python-dotenv==1.2.4
+tzdata==2026.6
+httpx==0.29.0
+psutil==7.2.2
+requests==2.34.2

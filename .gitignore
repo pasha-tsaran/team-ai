@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db*
+*.log
+data/
+.pytest_cache/
+.coverage*
+htmlcov/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+.idea/
+*.zip
+# Этот оригинал уже лежит рядом с идентичным Pipeline example.ipynb.
+/34_Extractive_QA_Pipeline.ipynb
